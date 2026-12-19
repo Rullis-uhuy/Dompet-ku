@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+
+    <!-- Orang (sketsa hitam) -->
+    <path android:fillColor="#000000" android:pathData="M33,33m-5.5,0a5.5,5.5 0,1 1,11 0a5.5,5.5 0,1 1,-11 0" />
+    <path android:strokeColor="#000000" android:strokeWidth="4.5" android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M33,40.5 L33,61 M33,61 L26,78 M33,61 L41,78 M33,46 L25,55 M33,46 L44,41" />
+    <!-- Uang (biru) melayang ke tempat sampah -->
+    <group android:rotation="-18" android:pivotX="52" android:pivotY="35">
+        <path android:fillColor="#000000" android:pathData="M45,31h14a1.5,1.5 0,0 1,1.5 1.5v6a1.5,1.5 0,0 1,-1.5 1.5h-14a1.5,1.5 0,0 1,-1.5 -1.5v-6a1.5,1.5 0,0 1,1.5 -1.5z" />
+        <path android:fillColor="#00000000" android:pathData="M52,35.5m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+    </group>
+    <group android:rotation="22" android:pivotX="66" android:pivotY="40">
+        <path android:fillColor="#000000" android:pathData="M59,36h14a1.5,1.5 0,0 1,1.5 1.5v6a1.5,1.5 0,0 1,-1.5 1.5h-14a1.5,1.5 0,0 1,-1.5 -1.5v-6a1.5,1.5 0,0 1,1.5 -1.5z" />
+        <path android:fillColor="#00000000" android:pathData="M66,40.5m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0" />
+    </group>
+    <!-- Tempat sampah (hijau) -->
+    <path android:fillColor="#000000" android:pathData="M65,49.5h16a1,1 0,0 1,1 1v2h-18v-2a1,1 0,0 1,1 -1z" />
+    <path android:fillColor="#000000" android:pathData="M58,53h30a2,2 0,0 1,2 2v1a2,2 0,0 1,-2 2h-30a2,2 0,0 1,-2 -2v-1a2,2 0,0 1,2 -2z" />
+    <path android:fillColor="#000000" android:pathData="M60,60h26l-2.5,20a2.5,2.5 0,0 1,-2.5 2h-16a2.5,2.5 0,0 1,-2.5 -2z" />
+    <path android:strokeColor="#00000000" android:strokeWidth="2" android:strokeLineCap="round" android:pathData="M67,65L68,77M73,65L73,77M79,65L78,77" />
+</vector>
