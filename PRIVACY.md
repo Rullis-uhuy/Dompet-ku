@@ -1,13 +1,13 @@
-# Kebijakan Privasi Dompet Notif
+# Kebijakan Privasi Dompetku
 
-**Tanggal Berlaku:** 18 Desember 2026
+**Tanggal Berlaku:** 19 Desember 2026
 
-Kebijakan Privasi ini menjelaskan bagaimana aplikasi Android "Dompet Notif" ("kami") mengelola informasi Anda. Kami berkomitmen untuk menjaga privasi Anda.
+Kebijakan Privasi ini menjelaskan bagaimana aplikasi Android "Dompetku" ("kami") mengelola informasi Anda. Kami berkomitmen untuk menjaga privasi Anda.
 
 ---
 
 ### Ringkasan
-Dompet Notif adalah aplikasi pencatat pengeluaran dan pemasukan otomatis. Aplikasi ini bekerja dengan membaca notifikasi yang muncul dari aplikasi keuangan Anda (termasuk notifikasi SMS banking). Aplikasi tidak membaca kotak masuk SMS. Kami menjunjung tinggi privasi: **seluruh data keuangan Anda disimpan secara lokal di perangkat Anda dan tidak pernah dikirim ke server mana pun.**
+Dompetku adalah aplikasi pencatat pengeluaran dan pemasukan otomatis. Aplikasi ini bekerja dengan membaca notifikasi yang muncul dari aplikasi keuangan Anda (termasuk notifikasi SMS banking). Aplikasi tidak membaca kotak masuk SMS. Kami menjunjung tinggi privasi: **seluruh data keuangan Anda disimpan secara lokal di perangkat Anda dan tidak pernah dikirim ke server mana pun.**
 
 ---
 
@@ -23,7 +23,7 @@ Aplikasi mengakses data berikut dan hanya menyimpannya di perangkat Anda:
 ### Cara Penggunaan Data
 Data yang disimpan digunakan semata-mata untuk:
 * Mencatat dan mengkategorikan pengeluaran dan pemasukan secara otomatis ke dalam aplikasi.
-* Menampilkan riwayat keuangan Anda secara lokal di dalam aplikasi Dompet Notif.
+* Menampilkan riwayat keuangan Anda secara lokal di dalam aplikasi Dompetku.
 
 ---
 
@@ -42,12 +42,12 @@ Kami **tidak pernah** membagikan, menjual, menyewakan, atau mengungkapkan data p
 ### Hak Pengguna
 Anda memiliki kendali penuh atas data Anda:
 * **Penarikan Izin:** Anda dapat mencabut izin Akses Notifikasi kapan saja melalui menu Setelan di perangkat Android Anda.
-* **Penghapusan Data:** Anda dapat menghapus data transaksi satu per satu langsung di dalam aplikasi, atau menghapus seluruh data secara permanen melalui menu **Setelan > Aplikasi > Dompet Notif > Hapus Data** atau dengan melakukan *uninstall* aplikasi.
+* **Penghapusan Data:** Anda dapat menghapus data transaksi satu per satu langsung di dalam aplikasi, atau menghapus seluruh data secara permanen melalui menu **Setelan > Aplikasi > Dompetku > Hapus Data** atau dengan melakukan *uninstall* aplikasi.
 
 ---
 
 ### Anak-anak
-Dompet Notif tidak ditujukan untuk digunakan oleh anak-anak di bawah usia 13 tahun. Aplikasi tidak mengirim informasi apa pun keluar dari perangkat, termasuk milik anak-anak.
+Dompetku tidak ditujukan untuk digunakan oleh anak-anak di bawah usia 13 tahun. Aplikasi tidak mengirim informasi apa pun keluar dari perangkat, termasuk milik anak-anak.
 
 ---
 
@@ -58,4 +58,4 @@ Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu. Setiap perubah
 
 ### Kontak
 Jika Anda memiliki pertanyaan atau kekhawatiran mengenai Kebijakan Privasi ini, silakan hubungi pengembang melalui:
-* **Email:** [EMAIL PENGEMBANG]
+* **Email:** [email kontak Anda]
