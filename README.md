@@ -4,6 +4,16 @@ Aplikasi Android yang mencatat pengeluaran/pemasukan **otomatis dari notifikasi*
 (tanpa API bank berbayar). Setiap transaksi menyimpan nama aplikasi sumbernya, mis.
 `- Rp 512.000 · BCA mobile`, `- Rp 3.000 · DANA`.
 
+## Tampilan aplikasi
+
+<p align="center">
+  <img src="screenshots/01-beranda.png" width="30%" alt="Beranda & ringkasan bulanan" />
+  <img src="screenshots/02-filter-tanggal.png" width="30%" alt="Filter rentang tanggal" />
+  <img src="screenshots/03-koreksi.png" width="30%" alt="Koreksi jenis transaksi" />
+</p>
+
+<p align="center"><sub>Dari kiri: beranda & ringkasan · filter rentang tanggal · koreksi jenis transaksi. Angka di atas hanya data contoh.</sub></p>
+
 ## Aplikasi yang dikenali
 BCA mobile, myBCA, BRImo, Livin' by Mandiri, BNI Mobile, wondr, BSI Mobile, Jenius, Bank Jago, SeaBank,
 OCTO, DANA, GoPay, OVO, ShopeePay, LinkAja, plus SMS banking (Google Messages / Samsung Messages).
