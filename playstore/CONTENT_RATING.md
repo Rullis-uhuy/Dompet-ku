@@ -10,4 +10,4 @@ Jawab semua pertанyaan berikut dengan "Tidak":
 
 Hasil yang diharapkan: rating "Untuk Semua Umur" (Everyone / PEGI 3).
 
-Email yang dipakai untuk kuesioner: [email kontak Anda]
+Email yang dipakai untuk kuesioner: rullis140@gmail.com

@@ -53,7 +53,7 @@ Aplikasi › Keuangan
 pencatat keuangan, pengeluaran, anggaran, dompet, keuangan pribadi
 
 ## Email kontak (WAJIB diisi)
-[email kontak Anda]
+rullis140@gmail.com
 
 ## Situs web (opsional)
 https://github.com/Rullis-uhuy/Dompet-ku

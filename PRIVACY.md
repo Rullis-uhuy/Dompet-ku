@@ -58,4 +58,4 @@ Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu. Setiap perubah
 
 ### Kontak
 Jika Anda memiliki pertanyaan atau kekhawatiran mengenai Kebijakan Privasi ini, silakan hubungi pengembang melalui:
-* **Email:** [email kontak Anda]
+* **Email:** rullis140@gmail.com
